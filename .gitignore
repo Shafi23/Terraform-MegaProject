@@ -1,0 +1,39 @@
+# Terraform state files (VERY IMPORTANT - contains secrets)
+*.tfstate
+*.tfstate.*
+
+# Crash log files
+crash.log
+
+# Terraform directory
+.terraform/
+
+# Terraform lock file (optional: commit or ignore based on team policy)
+# Usually you SHOULD commit this, so comment it out if needed
+# .terraform.lock.hcl
+
+
+# Override files
+override.tf
+override.tf.json
+*_override.tf
+*_override.tf.json
+
+# CLI configuration files
+.terraformrc
+terraform.rc
+
+# Plan output files
+*.tfplan
+
+# Logs
+*.log
+
+# Mac/Linux system files
+.DS_Store
+Thumbs.db
+
+.terraform/
+**/.terraform/
+*.tfstate
+*.tfstate.backup
